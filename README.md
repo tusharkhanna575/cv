@@ -23,3 +23,7 @@ Build with pdfLaTeX:
 ```bash
 cd general && pdflatex TusharKhanna_Resume.tex
 ```
+
+Google Drive: https://drive.google.com/file/d/13JBjZ1LEUUA8TBFKQ_rrJKzQm2-5M9gp/view
+
+Overleaf Project: https://www.overleaf.com/project/6a18505fe21d62b643f80e9e
