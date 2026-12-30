@@ -1,0 +1,95 @@
+% Compile with pdfLaTeX
+\documentclass[9pt,letterpaper]{extarticle}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[left=0.42in,right=0.42in,top=0.3in,bottom=0.3in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\hypersetup{
+  pdftitle={Tushar Khanna - Resume},
+  pdfauthor={Tushar Khanna},
+  pdfsubject={Python Backend, GenAI and AWS Developer},
+  pdfkeywords={Python, AWS, Amazon Bedrock, Agentic AI, MCP, RAG, FastAPI, LLM, ETL}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\titleformat{\section}{\fontsize{10}{12}\selectfont\bfseries}{}{0pt}{}[\vspace{-8pt}\rule{\linewidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{5pt}{-1.5pt}
+\setlist[itemize]{leftmargin=11pt,labelsep=5pt,itemsep=0.6pt,parsep=0pt,topsep=0.5pt,partopsep=0pt,label=\raisebox{0.2ex}{\scriptsize\textbullet}}
+\newcommand{\role}[4]{\textbf{#1}\hfill\textbf{#2}\par\textit{#3}\hfill\textit{#4}\par}
+\newcommand{\project}[3]{\textbf{#1} \,$|$\, \textit{#2}\hfill\href{#3}{\underline{GitHub}}\par}
+
+\begin{document}
+\begin{center}
+{\fontsize{18}{20}\selectfont\bfseries Tushar Khanna}\\[2pt]
+Python \& AWS Backend Developer \,$|$\, Gandhinagar, Gujarat, India\\[1pt]
+{\fontsize{7}{9}\selectfont +91 7389369160 \,$|$\, \href{mailto:tusharkhanna.dev@gmail.com}{tusharkhanna.dev@gmail.com} \,$|$\, \href{https://linkedin.com/in/tusharkhanna575}{linkedin.com/in/tusharkhanna575} \,$|$\, \href{https://github.com/tusharkhanna575}{github.com/tusharkhanna575} \,$|$\, \href{https://leetcode.com/u/tusharkhanna575}{leetcode.com/u/tusharkhanna575}}
+\end{center}
+\vspace{-6pt}
+
+\section{Summary}
+Python and AWS backend developer with 2 years at TCS across serverless services, asynchronous processing and CI/CD. Cut environment setup time by \textbf{80\%}, lowered S3 to EFS transfer latency by \textbf{60\%} and made DuckDB queries \textbf{75\% faster}. AWS Certified Generative AI Developer - Professional and \textbf{LeetCode Knight (top 2\% globally)}.
+
+\section{Experience}
+\role{Tata Consultancy Services (TCS Digital)}{Jan 2025 - Present}{Systems Engineer (Python and AWS Developer)}{Gandhinagar, Gujarat}
+\begin{itemize}
+\item Built serverless services with AWS Lambda, S3, EFS and CloudFormation, cutting environment setup time by \textbf{80\%}; automated Boto3 ingestion between S3 and EFS, lowering transfer latency by \textbf{60\%}.
+\item Set up asynchronous processing and alerts with SQS, SNS and SES, and automated build and deployment through AWS CodeBuild and CodePipeline CI/CD.
+\item Tuned \textbf{DuckDB} queries for \textbf{75\% faster} execution and integrated PostgreSQL and Oracle data sources into the Python backend.
+\item Engineered a Python and OpenPyXL ETL pipeline that writes \textbf{50 MB Excel reports in under 2 minutes}, processing about 80K rows across 7 worksheets.
+\item Building an \textbf{agentic GenAI chatbot} in Python on Amazon Bedrock and Bedrock AgentCore Runtime, containerized with Docker on AWS ECS, that runs multi-step tasks across enterprise applications.
+\item Wrote custom \textbf{MCP servers} that expose internal application features as agent tools, so the agent can act in external systems.
+\item Designing an \textbf{LLM-as-a-Judge} evaluation workflow that scores chatbot responses against defined criteria to measure agent output quality systematically.
+\end{itemize}
+\vspace{1pt}
+\role{Creative.ai}{Oct 2023 - Dec 2023}{Python Developer Intern}{Indore, Madhya Pradesh}
+\begin{itemize}
+\item Implemented \textbf{12+ stock-market indicators} (EMA, RSI, ADX, VWAP) in Python, improving trading signal accuracy by \textbf{18\%} over the existing baseline script.
+\item Automated IMAP/POP3 email ingestion, improving data availability by \textbf{30\%}, and refined ML signal-processing workflows, reducing latency by \textbf{25\%}.
+\end{itemize}
+
+\section{Projects}
+\project{sudohire: Resume-to-Job Matcher}{Python, FastAPI, Vertex AI, Amazon Bedrock, AWS SAM}{https://github.com/tusharkhanna575/sudohire}
+\begin{itemize}
+\item Built a stateless FastAPI service that scores resume-to-job fit in plain Python; the LLM only rates relevance, and ratings whose quotes are not in the resume are discarded.
+\item Designed for failure: per-call LLM timeouts that return \textbf{partial results}, with API throttling, X-Ray tracing and CloudWatch alarms on 5xx errors, function errors and p95 latency defined in SAM.
+\item Defined AWS infrastructure in SAM (Lambda container image, API Gateway) with a GitHub Actions OIDC deploy workflow; \textbf{620 automated tests} at \textbf{94\% coverage}.
+\end{itemize}
+\vspace{1pt}
+\project{AI Maintenance Scheduling Assistant}{Python, FastAPI, RAG, BM25, Sentence Transformers, Docker}{https://github.com/tusharkhanna575/ai-friday-hackathon}
+\begin{itemize}
+\item Reworked a team hackathon prototype into a \textbf{RAG assistant} with hybrid retrieval (BM25 and MiniLM embeddings, reciprocal rank fusion), cited answers and a fallback to source passages when citations or numbers fail verification.
+\item Benchmarked 5 chunking strategies on 32 labelled questions; structure-aware chunking matched the best fixed-size setup (29/32 correct first hits, keyword search) while sending \textbf{67\% less context}.
+\end{itemize}
+
+\section{Technical Skills}
+\textbf{Languages:} Python, SQL\par
+\textbf{Core:} Data Structures and Algorithms, OOP, System Design, Machine Learning, Deep Learning\par
+\textbf{AWS and DevOps:} ECS, Lambda, S3, EFS, CloudFormation, Boto3, SQS, SNS, SES, CodeBuild, CodePipeline, Docker, Git, CI/CD\par
+\textbf{Backend:} FastAPI, Flask, REST APIs, Pydantic, Streamlit, Pytest\par
+\textbf{Data and Databases:} ETL, DuckDB, PostgreSQL, Oracle, MySQL, OpenPyXL\par
+\textbf{GenAI and Agentic AI:} Amazon Bedrock, Bedrock AgentCore Runtime, Model Context Protocol (MCP), AI Agents, RAG, Prompt Engineering, \mbox{LLM-as-a-Judge}, NLP, Transformers\par
+
+\section{Certifications}
+\begin{itemize}
+\item \textbf{AWS Certified Generative AI Developer - Professional} (AIP-C01), score 876/1000, Nov 2026
+\item \textbf{Claude Certified Architect - Professional}, Anthropic, Sep 2026
+\end{itemize}
+
+\section{Education}
+\role{IES IPS Academy, Indore}{Nov 2020 - Jul 2024}{B.Tech (Honors), Computer Science and Engineering (AIML)}{\textbf{CGPA: 9.39/10}}
+Shri Guru Tegh Bahadur Academy, Ratlam (CBSE): Class XII 92.8\% (2020), Class X 90.2\% (2018)
+
+\section{Achievements}
+\begin{itemize}
+\item LeetCode peak contest rating \textbf{2089 (top 2\% globally)}, Knight badge, annual badges 2022 and 2024.
+\item \textbf{Star of the Month}, Tata Consultancy Services, November 2025.
+\item \textbf{AI/ML and Data Science Lead}, Google Developer Student Clubs (GDSC) IPS Academy, Aug 2022 - Mar 2024.
+\item Selected for \textbf{Amazon ML Summer School 2022} from 5,000+ candidates; \textbf{Microsoft Engage 2022} mentee from 20,000+ applicants.
+\end{itemize}
+\end{document}
